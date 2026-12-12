@@ -17,6 +17,11 @@ import image15 from "./15.jpg"
 import image16 from "./16.jpg"
 import image17 from "./17.jpg"
 import image18 from "./18.jpg"
+import image19 from "./19.jpg"
+import image20 from "./20.jpg"
+import image21 from "./21.jpg"
+import image22 from "./22.jpg"
+
 
 /**
  * 메인 커버 이미지
@@ -45,4 +50,8 @@ export const GALLERY_IMAGES = [
   image16,
   image17,
   image18,
+  image19,
+  image20,
+  image21,
+  image22,
 ]
